@@ -1,0 +1,105 @@
+# category|en|ar|es|fr|de|it|tr
+Greetings|Hello, nice to meet you|أهلا، تشرفت بيك|Hola, mucho gusto|Bonjour, enchanté|Hallo, freut mich|Ciao, piacere|Merhaba, tanıştığımıza memnun oldum
+Greetings|How are you?|عامل إيه؟|¿Cómo estás?|Comment ça va ?|Wie geht es dir?|Come stai?|Nasılsın?
+Greetings|I am fine, thank you|أنا كويس، شكرا|Estoy bien, gracias|Je vais bien, merci|Mir geht es gut, danke|Sto bene, grazie|İyiyim, teşekkürler
+Greetings|What is your name?|اسمك إيه؟|¿Cómo te llamas?|Comment tu t'appelles ?|Wie heißt du?|Come ti chiami?|Adın ne?
+Greetings|My name is Karem|اسمي كارم|Me llamo Karem|Je m'appelle Karem|Ich heiße Karem|Mi chiamo Karem|Benim adım Karem
+Greetings|Where are you from?|انت منين؟|¿De dónde eres?|D'où viens-tu ?|Woher kommst du?|Di dove sei?|Nerelisin?
+Greetings|See you later|أشوفك بعدين|Hasta luego|À plus tard|Bis später|A dopo|Sonra görüşürüz
+Greetings|Good night|تصبح على خير|Buenas noches|Bonne nuit|Gute Nacht|Buonanotte|İyi geceler
+Learning|Can you speak slowly, please?|ممكن تتكلم ببطء لو سمحت؟|¿Puedes hablar despacio, por favor?|Peux-tu parler lentement, s'il te plaît ?|Kannst du bitte langsam sprechen?|Puoi parlare lentamente, per favore?|Lütfen yavaş konuşabilir misin?
+Learning|I do not understand|أنا مش فاهم|No entiendo|Je ne comprends pas|Ich verstehe nicht|Non capisco|Anlamıyorum
+Learning|Can you repeat that?|ممكن تعيد تاني؟|¿Puedes repetirlo?|Peux-tu répéter ?|Kannst du das wiederholen?|Puoi ripeterlo?|Tekrar eder misin?
+Learning|How do you say this word?|بتقول الكلمة دي إزاي؟|¿Cómo se dice esta palabra?|Comment dit-on ce mot ?|Wie sagt man dieses Wort?|Come si dice questa parola?|Bu kelime nasıl söylenir?
+Learning|Please correct my mistakes|لو سمحت صحح أخطائي|Por favor, corrige mis errores|Corrige mes erreurs, s'il te plaît|Bitte korrigiere meine Fehler|Per favore, correggi i miei errori|Lütfen hatalarımı düzelt
+Learning|I am learning your language|أنا بتعلم لغتك|Estoy aprendiendo tu idioma|J'apprends ta langue|Ich lerne deine Sprache|Sto imparando la tua lingua|Senin dilini öğreniyorum
+Learning|What does this mean?|ده معناه إيه؟|¿Qué significa esto?|Qu'est-ce que ça veut dire ?|Was bedeutet das?|Cosa significa questo?|Bu ne demek?
+Learning|Let's practice together|تعالى نتمرن مع بعض|Practiquemos juntos|Pratiquons ensemble|Lass uns zusammen üben|Facciamo pratica insieme|Birlikte pratik yapalım
+Travel|Where is the train station?|فين محطة القطر؟|¿Dónde está la estación de tren?|Où est la gare ?|Wo ist der Bahnhof?|Dov'è la stazione?|Tren istasyonu nerede?
+Travel|How much is a ticket?|التذكرة بكام؟|¿Cuánto cuesta un billete?|Combien coûte un billet ?|Wie viel kostet eine Fahrkarte?|Quanto costa un biglietto?|Bilet ne kadar?
+Travel|I need a taxi|محتاج تاكسي|Necesito un taxi|J'ai besoin d'un taxi|Ich brauche ein Taxi|Ho bisogno di un taxi|Taksiye ihtiyacım var
+Travel|Is this seat free?|الكرسي ده فاضي؟|¿Está libre este asiento?|Cette place est-elle libre ?|Ist dieser Platz frei?|Questo posto è libero?|Bu koltuk boş mu?
+Travel|I have a reservation|أنا حاجز|Tengo una reserva|J'ai une réservation|Ich habe eine Reservierung|Ho una prenotazione|Rezervasyonum var
+Travel|Where is the bathroom?|فين الحمام؟|¿Dónde está el baño?|Où sont les toilettes ?|Wo ist die Toilette?|Dov'è il bagno?|Tuvalet nerede?
+Travel|Can you help me, please?|ممكن تساعدني لو سمحت؟|¿Puede ayudarme, por favor?|Pouvez-vous m'aider, s'il vous plaît ?|Können Sie mir bitte helfen?|Può aiutarmi, per favore?|Bana yardım edebilir misiniz?
+Travel|I am lost|أنا تهت|Estoy perdido|Je suis perdu|Ich habe mich verlaufen|Mi sono perso|Kayboldum
+Food|A table for two, please|طاولة لاتنين لو سمحت|Una mesa para dos, por favor|Une table pour deux, s'il vous plaît|Einen Tisch für zwei, bitte|Un tavolo per due, per favore|İki kişilik masa lütfen
+Food|The menu, please|المنيو لو سمحت|La carta, por favor|La carte, s'il vous plaît|Die Speisekarte, bitte|Il menù, per favore|Menüyü alabilir miyim
+Food|I would like water|عايز مية|Quisiera agua|Je voudrais de l'eau|Ich möchte Wasser|Vorrei dell'acqua|Su istiyorum
+Food|It is delicious|ده تحفة|Está delicioso|C'est délicieux|Es ist lecker|È delizioso|Çok lezzetli
+Food|I am allergic to nuts|عندي حساسية من المكسرات|Soy alérgico a los frutos secos|Je suis allergique aux noix|Ich bin allergisch gegen Nüsse|Sono allergico alla frutta secca|Fındığa alerjim var
+Food|The bill, please|الحساب لو سمحت|La cuenta, por favor|L'addition, s'il vous plaît|Die Rechnung, bitte|Il conto, per favore|Hesap lütfen
+Food|Without sugar, please|من غير سكر لو سمحت|Sin azúcar, por favor|Sans sucre, s'il vous plaît|Ohne Zucker, bitte|Senza zucchero, per favore|Şekersiz lütfen
+Food|Is this vegetarian?|ده نباتي؟|¿Es vegetariano?|Est-ce végétarien ?|Ist das vegetarisch?|È vegetariano?|Bu vejetaryen mi?
+Shopping|How much is this?|ده بكام؟|¿Cuánto cuesta esto?|Combien ça coûte ?|Wie viel kostet das?|Quanto costa questo?|Bu ne kadar?
+Shopping|It is too expensive|ده غالي أوي|Es demasiado caro|C'est trop cher|Das ist zu teuer|È troppo caro|Bu çok pahalı
+Shopping|Do you have a smaller size?|عندك مقاس أصغر؟|¿Tiene una talla más pequeña?|Avez-vous une taille plus petite ?|Haben Sie eine kleinere Größe?|Ha una taglia più piccola?|Daha küçük bedeni var mı?
+Shopping|Can I pay by card?|ينفع أدفع بالكارت؟|¿Puedo pagar con tarjeta?|Puis-je payer par carte ?|Kann ich mit Karte bezahlen?|Posso pagare con la carta?|Kartla ödeyebilir miyim?
+Shopping|I am just looking, thanks|بتفرج بس، شكرا|Solo estoy mirando, gracias|Je regarde seulement, merci|Ich schaue nur, danke|Sto solo guardando, grazie|Sadece bakıyorum, teşekkürler
+Shopping|I will take it|هاخده|Me lo llevo|Je le prends|Ich nehme es|Lo prendo|Bunu alıyorum
+Shopping|Can I get a receipt?|ممكن إيصال؟|¿Me da un recibo?|Puis-je avoir un reçu ?|Kann ich eine Quittung haben?|Posso avere la ricevuta?|Fiş alabilir miyim?
+Shopping|Where can I find shoes?|ألاقي الجزم فين؟|¿Dónde puedo encontrar zapatos?|Où puis-je trouver des chaussures ?|Wo finde ich Schuhe?|Dove trovo le scarpe?|Ayakkabıları nerede bulabilirim?
+Emergency|Help!|الحقوني!|¡Ayuda!|Au secours !|Hilfe!|Aiuto!|İmdat!
+Emergency|Call an ambulance|اطلبوا الإسعاف|Llamen a una ambulancia|Appelez une ambulance|Rufen Sie einen Krankenwagen|Chiamate un'ambulanza|Ambulans çağırın
+Emergency|I need a doctor|محتاج دكتور|Necesito un médico|J'ai besoin d'un médecin|Ich brauche einen Arzt|Ho bisogno di un medico|Doktora ihtiyacım var
+Emergency|Call the police|اتصلوا بالشرطة|Llamen a la policía|Appelez la police|Rufen Sie die Polizei|Chiamate la polizia|Polisi arayın
+Emergency|I lost my passport|ضاع مني الباسبور|He perdido mi pasaporte|J'ai perdu mon passeport|Ich habe meinen Pass verloren|Ho perso il passaporto|Pasaportumu kaybettim
+Emergency|Where is the nearest hospital?|فين أقرب مستشفى؟|¿Dónde está el hospital más cercano?|Où est l'hôpital le plus proche ?|Wo ist das nächste Krankenhaus?|Dov'è l'ospedale più vicino?|En yakın hastane nerede?
+Emergency|It hurts here|بيوجعني هنا|Me duele aquí|J'ai mal ici|Hier tut es weh|Mi fa male qui|Burası ağrıyor
+Emergency|I do not feel well|مش حاسس إني كويس|No me siento bien|Je ne me sens pas bien|Mir ist nicht gut|Non mi sento bene|Kendimi iyi hissetmiyorum
+Friends|Do you want to be friends?|تحب نبقى أصحاب؟|¿Quieres que seamos amigos?|Tu veux qu'on soit amis ?|Möchtest du Freunde sein?|Vuoi essere mio amico?|Arkadaş olmak ister misin?
+Friends|What do you do for fun?|بتعمل إيه للتسلية؟|¿Qué haces para divertirte?|Que fais-tu pour t'amuser ?|Was machst du zum Spaß?|Cosa fai per divertirti?|Eğlenmek için ne yaparsın?
+Friends|I love music|بحب الموسيقى|Me encanta la música|J'adore la musique|Ich liebe Musik|Amo la musica|Müziği çok severim
+Friends|Let's have a voice call|تعالى نعمل مكالمة صوت|Hagamos una llamada de voz|Faisons un appel vocal|Lass uns telefonieren|Facciamo una chiamata vocale|Sesli arama yapalım
+Friends|That is funny|ده مضحك|Eso es gracioso|C'est drôle|Das ist lustig|È divertente|Bu çok komik
+Friends|Thank you for your help|شكرا على مساعدتك|Gracias por tu ayuda|Merci pour ton aide|Danke für deine Hilfe|Grazie per il tuo aiuto|Yardımın için teşekkürler
+Friends|I am sorry|أنا آسف|Lo siento|Je suis désolé|Es tut mir leid|Mi dispiace|Özür dilerim
+Friends|Congratulations!|مبروك!|¡Felicidades!|Félicitations !|Herzlichen Glückwunsch!|Congratulazioni!|Tebrikler!
+Directions|Turn left|لف شمال|Gira a la izquierda|Tourne à gauche|Biege links ab|Gira a sinistra|Sola dön
+Directions|Turn right|لف يمين|Gira a la derecha|Tourne à droite|Biege rechts ab|Gira a destra|Sağa dön
+Directions|Go straight ahead|امشي على طول|Sigue recto|Va tout droit|Gehe geradeaus|Vai dritto|Düz git
+Directions|Is it far from here?|هو بعيد من هنا؟|¿Está lejos de aquí?|Est-ce loin d'ici ?|Ist es weit von hier?|È lontano da qui?|Buradan uzak mı?
+Directions|Can you show me on the map?|ممكن تورّيني على الخريطة؟|¿Puedes mostrármelo en el mapa?|Peux-tu me le montrer sur la carte ?|Kannst du es mir auf der Karte zeigen?|Puoi mostrarmelo sulla mappa?|Bana haritada gösterebilir misin?
+Directions|It is near the bank|هو قريب من البنك|Está cerca del banco|C'est près de la banque|Es ist in der Nähe der Bank|È vicino alla banca|Bankanın yakınında
+Directions|How long does it take?|ياخد وقت قد إيه؟|¿Cuánto tarda?|Combien de temps ça prend ?|Wie lange dauert es?|Quanto tempo ci vuole?|Ne kadar sürer?
+Directions|Where is the bus stop?|فين موقف الأتوبيس؟|¿Dónde está la parada de autobús?|Où est l'arrêt de bus ?|Wo ist die Bushaltestelle?|Dov'è la fermata dell'autobus?|Otobüs durağı nerede?
+Numbers & Time|What time is it?|الساعة كام؟|¿Qué hora es?|Quelle heure est-il ?|Wie spät ist es?|Che ore sono?|Saat kaç?
+Numbers & Time|It is half past three|الساعة تلاتة ونص|Son las tres y media|Il est trois heures et demie|Es ist halb vier|Sono le tre e mezza|Saat üç buçuk
+Numbers & Time|See you tomorrow|أشوفك بكرة|Hasta mañana|À demain|Bis morgen|A domani|Yarın görüşürüz
+Numbers & Time|Today is Monday|النهارده الاتنين|Hoy es lunes|Aujourd'hui, c'est lundi|Heute ist Montag|Oggi è lunedì|Bugün pazartesi
+Numbers & Time|I am free this evening|أنا فاضي الليلة|Estoy libre esta noche|Je suis libre ce soir|Ich habe heute Abend Zeit|Sono libero stasera|Bu akşam boşum
+Numbers & Time|It costs ten pounds|ده بعشرة جنيه|Cuesta diez libras|Ça coûte dix livres|Es kostet zehn Pfund|Costa dieci sterline|On pound
+Numbers & Time|I have two brothers|عندي أخوين|Tengo dos hermanos|J'ai deux frères|Ich habe zwei Brüder|Ho due fratelli|İki erkek kardeşim var
+Numbers & Time|Wait five minutes|استنى خمس دقايق|Espera cinco minutos|Attends cinq minutes|Warte fünf Minuten|Aspetta cinque minuti|Beş dakika bekle
+Weather|It is very hot today|الجو حر أوي النهارده|Hace mucho calor hoy|Il fait très chaud aujourd'hui|Heute ist es sehr heiß|Oggi fa molto caldo|Bugün hava çok sıcak
+Weather|It is raining|بتمطر|Está lloviendo|Il pleut|Es regnet|Sta piovendo|Yağmur yağıyor
+Weather|It is cold outside|الجو برد برة|Hace frío afuera|Il fait froid dehors|Draußen ist es kalt|Fuori fa freddo|Dışarısı soğuk
+Weather|What is the weather like?|الجو عامل إزاي؟|¿Cómo está el tiempo?|Quel temps fait-il ?|Wie ist das Wetter?|Che tempo fa?|Hava nasıl?
+Weather|I like sunny days|بحب الأيام المشمسة|Me gustan los días soleados|J'aime les jours ensoleillés|Ich mag sonnige Tage|Mi piacciono le giornate di sole|Güneşli günleri severim
+Weather|Take an umbrella|خد شمسية|Lleva un paraguas|Prends un parapluie|Nimm einen Regenschirm mit|Porta un ombrello|Şemsiye al
+Weather|It is windy|فيه هوا|Hace viento|Il y a du vent|Es ist windig|C'è vento|Rüzgarlı
+Weather|Winter is my favorite season|الشتا فصلي المفضل|El invierno es mi estación favorita|L'hiver est ma saison préférée|Der Winter ist meine Lieblingsjahreszeit|L'inverno è la mia stagione preferita|Kış en sevdiğim mevsim
+Work & Study|I work as an engineer|أنا بشتغل مهندس|Trabajo como ingeniero|Je travaille comme ingénieur|Ich arbeite als Ingenieur|Lavoro come ingegnere|Mühendis olarak çalışıyorum
+Work & Study|I am a student|أنا طالب|Soy estudiante|Je suis étudiant|Ich bin Student|Sono uno studente|Ben öğrenciyim
+Work & Study|I have an exam tomorrow|عندي امتحان بكرة|Tengo un examen mañana|J'ai un examen demain|Ich habe morgen eine Prüfung|Ho un esame domani|Yarın sınavım var
+Work & Study|Can we have a meeting?|ممكن نعمل اجتماع؟|¿Podemos tener una reunión?|Peut-on avoir une réunion ?|Können wir ein Meeting haben?|Possiamo fare una riunione?|Toplantı yapabilir miyiz?
+Work & Study|I am busy right now|أنا مشغول دلوقتي|Estoy ocupado ahora|Je suis occupé en ce moment|Ich bin gerade beschäftigt|Sono occupato in questo momento|Şu an meşgulüm
+Work & Study|Thank you for your time|شكرا على وقتك|Gracias por su tiempo|Merci pour votre temps|Danke für Ihre Zeit|Grazie per il suo tempo|Zaman ayırdığınız için teşekkürler
+Work & Study|I need more practice|محتاج تمرين أكتر|Necesito más práctica|J'ai besoin de plus de pratique|Ich brauche mehr Übung|Ho bisogno di più pratica|Daha fazla pratiğe ihtiyacım var
+Work & Study|Please send me an email|ابعتلي إيميل لو سمحت|Envíame un correo, por favor|Envoie-moi un e-mail, s'il te plaît|Schick mir bitte eine E-Mail|Mandami un'email, per favore|Lütfen bana e-posta gönder
+Health|I have a headache|عندي صداع|Tengo dolor de cabeza|J'ai mal à la tête|Ich habe Kopfschmerzen|Ho mal di testa|Başım ağrıyor
+Health|I have a fever|عندي سخونية|Tengo fiebre|J'ai de la fièvre|Ich habe Fieber|Ho la febbre|Ateşim var
+Health|I need medicine|محتاج دوا|Necesito medicina|J'ai besoin de médicaments|Ich brauche Medizin|Ho bisogno di medicine|İlaca ihtiyacım var
+Health|Where is the pharmacy?|فين الصيدلية؟|¿Dónde está la farmacia?|Où est la pharmacie ?|Wo ist die Apotheke?|Dov'è la farmacia?|Eczane nerede?
+Health|I am tired|أنا تعبان|Estoy cansado|Je suis fatigué|Ich bin müde|Sono stanco|Yorgunum
+Health|I need to rest|محتاج أرتاح|Necesito descansar|J'ai besoin de me reposer|Ich muss mich ausruhen|Ho bisogno di riposare|Dinlenmem gerekiyor
+Health|Drink more water|اشرب مية أكتر|Bebe más agua|Bois plus d'eau|Trink mehr Wasser|Bevi più acqua|Daha fazla su iç
+Health|Take care of yourself|خد بالك من نفسك|Cuídate|Prends soin de toi|Pass auf dich auf|Abbi cura di te|Kendine iyi bak
+Family|This is my family|دي عيلتي|Esta es mi familia|Voici ma famille|Das ist meine Familie|Questa è la mia famiglia|Bu benim ailem
+Family|I have one sister|عندي أخت واحدة|Tengo una hermana|J'ai une sœur|Ich habe eine Schwester|Ho una sorella|Bir kız kardeşim var
+Family|My father is a teacher|بابا مدرس|Mi padre es profesor|Mon père est professeur|Mein Vater ist Lehrer|Mio padre è un insegnante|Babam öğretmen
+Family|How old are you?|عندك كام سنة؟|¿Cuántos años tienes?|Quel âge as-tu ?|Wie alt bist du?|Quanti anni hai?|Kaç yaşındasın?
+Family|I am twenty years old|عندي عشرين سنة|Tengo veinte años|J'ai vingt ans|Ich bin zwanzig Jahre alt|Ho vent'anni|Yirmi yaşındayım
+Family|Do you have children?|عندك أولاد؟|¿Tienes hijos?|As-tu des enfants ?|Hast du Kinder?|Hai figli?|Çocuğun var mı?
+Family|I miss my family|وحشتني عيلتي|Extraño a mi familia|Ma famille me manque|Ich vermisse meine Familie|Mi manca la mia famiglia|Ailemi özledim
+Family|My mother cooks very well|ماما بتطبخ حلو أوي|Mi madre cocina muy bien|Ma mère cuisine très bien|Meine Mutter kocht sehr gut|Mia madre cucina molto bene|Annem çok güzel yemek yapar
