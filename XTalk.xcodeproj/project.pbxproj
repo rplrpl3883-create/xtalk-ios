@@ -928,14 +928,14 @@
 			isa = PBXFileReference;
 			lastKnownFileType = text.plist.strings;
 			name = ar;
-			path = ar.lproj/Localizable.strings;
+			path = Localizable.strings;
 			sourceTree = "<group>";
 		};
 		DCBCB5B10D201246DDB3299E /* en */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = text.plist.strings;
 			name = en;
-			path = en.lproj/Localizable.strings;
+			path = Localizable.strings;
 			sourceTree = "<group>";
 		};
 		4BCB626AC1CD758FDFA24E0E /* Assets.xcassets */ = {
@@ -1186,29 +1186,11 @@
 			isa = PBXGroup;
 			children = (
 							6F96CD9CE0CF1B2843F423C2 /* Localizable.strings */,
-							4C1B676F852816D501ACF3BA /* ar.lproj */,
-							EA68DCA72002CC2DD1A7E4CD /* en.lproj */,
 							017B12216A0981DD0EDF32D0 /* phrasebook.txt */,
 							213E010107AB9AD8B414E36B /* starters.txt */,
 							4BCB626AC1CD758FDFA24E0E /* Assets.xcassets */,
 						);
 			path = Resources;
-			sourceTree = "<group>";
-		};
-		4C1B676F852816D501ACF3BA /* ar.lproj */ = {
-			isa = PBXGroup;
-			children = (
-							3C0960138FB50F5BEA3E211A /* Localizable.strings */,
-						);
-			path = ar.lproj;
-			sourceTree = "<group>";
-		};
-		EA68DCA72002CC2DD1A7E4CD /* en.lproj */ = {
-			isa = PBXGroup;
-			children = (
-							DCBCB5B10D201246DDB3299E /* Localizable.strings */,
-						);
-			path = en.lproj;
 			sourceTree = "<group>";
 		};
 		B6346D3B3FFCEA4422AAA296 /* Services */ = {
